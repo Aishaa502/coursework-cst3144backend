@@ -16,6 +16,7 @@ const lesson = [//seed data and test mongodb connection.
         rating: 3,
         image: '/images/pottery.png',
     },
+
     {
         subject: 'swimming Lessons',
         location: 'JBR',
@@ -24,6 +25,7 @@ const lesson = [//seed data and test mongodb connection.
         rating: 4,
         image: '/images/swimming.png'
     },
+
     {
         subject: 'Guitar Lessons',
         location: 'Al-Quoz',
@@ -32,6 +34,7 @@ const lesson = [//seed data and test mongodb connection.
         rating: 5,
         image: '/images/guitar.png'
     },
+
     {
         subject: 'piano Classes',
         location: 'Al-sufuoh',
@@ -40,6 +43,7 @@ const lesson = [//seed data and test mongodb connection.
         rating: 4,
         image: '/images/piano.png'
     },
+
     {
         subject: 'Cooking Classes',
         location: 'Downtown Dubai',
@@ -48,6 +52,7 @@ const lesson = [//seed data and test mongodb connection.
         rating: 3,
         image: '/images/cooking.png' 
     },
+
     {
         subject: 'Photography Classes',
         location: 'Jumeirah Beach',
@@ -56,6 +61,7 @@ const lesson = [//seed data and test mongodb connection.
         rating: 4,
         image: '/images/photography.png' 
     },
+
     {
         subject: 'Dance Classes',
         location: 'Business Bay',
@@ -64,6 +70,7 @@ const lesson = [//seed data and test mongodb connection.
         rating: 5,
         image: '/images/dance.png'       
     },
+
     {
         subject: 'Painting Classes',
         location: 'Bur Dubai',
@@ -72,6 +79,7 @@ const lesson = [//seed data and test mongodb connection.
         rating: 4,
         image: '/images/painting.png'    
     },
+
     {
         subject: 'Martial Arts Training',
         location: 'Emaar Beachfront',
@@ -80,6 +88,7 @@ const lesson = [//seed data and test mongodb connection.
         rating: 5,
         image: '/images/martial.png'    
     },
+    
     {
         subject: 'French Classes',
         location: 'Business Bay',
