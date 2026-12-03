@@ -88,7 +88,7 @@ const lesson = [//seed data and test mongodb connection.
         rating: 5,
         image: '/images/martial.png'    
     },
-    
+
     {
         subject: 'French Classes',
         location: 'Business Bay',
@@ -107,36 +107,42 @@ const teachers = [
         email: 'jessica.smith@gmail.com',
         lessons: ['Pottery and Crafts']
     },
+
     {
         FirstName: 'john',
         LastName: 'doe',
         email: 'john.doe@gmail.com',
         lessons: ['swimming Lessons']
     },
+
     {
         FirstName: 'emily',
         LastName: 'johnson',
         email: 'emily.johnson@gmail.com',
         lessons: ['Guitar Lessons', 'piano Classes']
     },
+
     {
         FirstName: 'michael',
         LastName: 'brown',
         email: 'michaelbrown@gmail.com',
         lessons: ['Cooking Classes']
     },
+
     {
         FirstName:'channel',
         LastName:'bootswa',
         email: 'channelbootswa@gmail.com',
         lessons: ['Photography Classes', 'Dance Classes']
     },
+
     {
         FirstName:'regina',
         LastName:'damson',
         email: 'reginadamson@gmail.com',
         lessons: ['Painting Classes', 'French Classes']
     },
+    
     {
         FirstName:'kobi',
         LastName:'bryan',
