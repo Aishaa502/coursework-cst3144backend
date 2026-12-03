@@ -7,7 +7,7 @@ const client = new MongoClient(uri);
 const database = 'classscout';
 
 // Lesson data
-const lesson = [//seed data and test mongodb connection.
+const lesson = [
     {
         subject: 'Pottery and Crafts',
         location: 'Dubai Marina',
@@ -142,7 +142,7 @@ const teachers = [
         email: 'reginadamson@gmail.com',
         lessons: ['Painting Classes', 'French Classes']
     },
-    
+
     {
         FirstName:'kobi',
         LastName:'bryan',
@@ -159,21 +159,13 @@ async function seedDB() {
         const db = client.db(database);
 
         console.log('Connected to MongoDB');
-
-        // Clear existing lesson data
         console.log('Clearing existing lessons');
 
         await db.collection('lesson').deleteMany({});
-
-        // Insert lessons
         console.log('Inserting lessons');
-        
         await db.collection('lesson').insertMany(lesson);
 
-        // Clear existing teachers data
         await db.collection('teachers').deleteMany({});
-        
-        // Insert teachers
         const teacherResult = await db.collection('teachers').insertMany(teachers);
 
         // Get all teachers
