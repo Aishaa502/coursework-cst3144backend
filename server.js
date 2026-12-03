@@ -5,6 +5,14 @@ const path = require("path");
 
 const app = express();
 
+// the 'logger' middleware
+app.use(function(req, res, next) {
+    console.log("Request method" + req.method);
+    console.log("Request URL: " + req.url);
+    console.log("Request date: " + new Date()); //log incoming requests
+    next();
+ });
+
 app.use(express.json()); // for parsing application/json
 app.set('port',3000);
 
@@ -33,14 +41,6 @@ async function startServer() {
 
         console.log("Connected successfully to MongoDB");
         db = client.db('classscout');
-        
-         // the 'logger' middleware
-        app.use(function(req, res, next) {
-            console.log("Request method" + req.method);
-            console.log("Request URL: " + req.url);
-            console.log("Request date: " + new Date()); //log incoming requests
-            next();
-        });
 
          // Static file server middleware
         app.use('/images', express.static(
