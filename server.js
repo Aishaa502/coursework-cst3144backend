@@ -36,6 +36,7 @@ async function startServer() {
         
          // the 'logger' middleware
         app.use(function(req, res, next) {
+            console.log("Request method" + req.method);
             console.log("Request URL: " + req.url);
             console.log("Request date: " + new Date()); //log incoming requests
             next();
