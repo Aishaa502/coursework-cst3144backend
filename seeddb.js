@@ -157,11 +157,11 @@ async function seedDB() {
         await client.connect();
 
         const db = client.db(database);
-
         console.log('Connected to MongoDB');
-        console.log('Clearing existing lessons');
 
+        console.log('Clearing existing lessons');
         await db.collection('lesson').deleteMany({});
+        
         console.log('Inserting lessons');
         await db.collection('lesson').insertMany(lesson);
 
@@ -185,6 +185,14 @@ async function seedDB() {
         }
         console.log('Teachers inserted and connected to lessons!');
         console.log('Database seeding completed!');  
+
+        // Display database seeding summary
+        const lessonCount = await db.collection('lesson').countDocuments();
+        const teacherCount = await db.collection('teachers').countDocuments();
+
+        console.log("Database seeding summary:");
+        console.log(`Total lessons: ${lessonCount}`);
+        console.log(`Total teachers: ${teacherCount}`);
 
     } catch (error) {
         console.error('Error seeding database:', error);
