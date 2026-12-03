@@ -239,7 +239,6 @@ async function startServer() {
 } catch (error) {
         console.error('MongoDB connection failed:', error);
     } finally {
-        // await client.close(); // Uncomment this line if you want to close the connection when the server stops
     }
 }
 
