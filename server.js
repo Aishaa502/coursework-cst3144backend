@@ -24,7 +24,7 @@ app.use((req, res, next) => {
 
 //Connect to MongoDB
 const uri = process.env.MONGODB_URI;
-const client = new MongoClient(uri);
+const client = new MongoClient(uri); //create a mongoDB client to manage DB connection.
 let db;
 
 async function startServer() {
@@ -37,7 +37,7 @@ async function startServer() {
          // the 'logger' middleware
         app.use(function(req, res, next) {
             console.log("Request URL: " + req.url);
-            console.log("Request date: " + new Date());
+            console.log("Request date: " + new Date()); //log incoming requests
             next();
         });
 
