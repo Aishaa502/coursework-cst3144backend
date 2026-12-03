@@ -81,8 +81,7 @@ async function startServer() {
         // Search lessons
         app.get('/search/:query', async (req, res, next) => {
             try {
-                const searchQuery = req.params.query;
-
+                const searchQuery = req.params.query.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
                 const results = await db.collection('lesson').find({
                     $or: [
                         { subject: { $regex: searchQuery, $options: 'i' } },
