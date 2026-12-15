@@ -14,7 +14,7 @@ app.use(function(req, res, next) {
  });
 
 app.use(express.json()); // for parsing application/json
-app.set('port',3000);
+
 
 //Configure CORS
 app.use((req, res, next) => {
@@ -236,10 +236,8 @@ async function startServer() {
         app.listen(port, () => {
             console.log(`Express.js server is running on port ${port}`);
         });
-    
-} catch (error) {
+    } catch (error) {
         console.error('MongoDB connection failed:', error);
-    } finally {
     }
 }
 
